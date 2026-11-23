@@ -9,4 +9,9 @@ import { Pedido } from '../pedido';
 })
 export class ListaPedidoHelados {
   pedido = inject(Pedido);
+
+  vaciar() {
+    if (!confirm(`Seguro que quieres eliminar ${this.pedido.total()} productos?`)) return;
+    this.pedido.vaciar();
+  }
 }

@@ -1,2 +1,2 @@
-<input #introTarea />
+<input #introTarea (keyup.enter)="tarea.agregar(introTarea.value); introTarea.value = ''" />
 <button (click)="tarea.agregar(introTarea.value); introTarea.value = ''">Agregar</button>

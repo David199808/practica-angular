@@ -35,4 +35,8 @@ export class Pedido {
       this.items.update((anterior) => anterior.filter((i) => i !== item));
     }
   }
+
+  vaciar() {
+    this.items.set([]);
+  }
 }

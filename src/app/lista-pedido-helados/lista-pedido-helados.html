@@ -1,11 +1,12 @@
 <h3>🧾 Tu pedido</h3>
 <ul>
   @for (item of pedido.items(); track item.id + item.tamano) {
-    <li>
+    <li [class.popular]="item.cantidad >= 3">
       Helado {{ item.id }} - {{ item.tamano }} x {{ item.cantidad }}
       <button (click)="pedido.restar(item.id, item.tamano)">-</button>
     </li>
   } @empty {
-    <li>An no has pedido helados</li>
+    <li>Aún no has pedido helados</li>
   }
 </ul>
+<button [disabled]="pedido.items().length === 0" (click)="vaciar()">Vaciar pedido</button>
