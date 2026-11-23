@@ -18,6 +18,7 @@ import { MenuHelados } from './menu-helados/menu-helados';
 import { FormularioTarea } from './formulario-tarea/formulario-tarea';
 import { ListaTarea } from './lista-tarea/lista-tarea';
 import { ListaPedidoHelados } from './lista-pedido-helados/lista-pedido-helados';
+import { Cronometro } from './cronometro/cronometro';
 
 @Component({
   imports: [
@@ -39,6 +40,7 @@ import { ListaPedidoHelados } from './lista-pedido-helados/lista-pedido-helados'
     FormularioTarea,
     ListaTarea,
     ListaPedidoHelados,
+    Cronometro,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
@@ -46,6 +48,8 @@ import { ListaPedidoHelados } from './lista-pedido-helados/lista-pedido-helados'
 })
 export class App {
   protected readonly title = signal('practica-angular');
+  mostrar = signal(true);
+  verCronometro = signal(true);
   nombre = 'Juan David';
   contador = 0;
   frutas = ['mango', 'fresa', 'banano'];

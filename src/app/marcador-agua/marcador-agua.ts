@@ -9,4 +9,12 @@ import { Agua } from '../agua';
 })
 export class MarcadorAgua {
   agua = inject(Agua);
+
+  ngOnInit() {
+    console.log('💧 Nací');
+  }
+
+  ngOnDestroy() {
+    console.log('💧 Me fui');
+  }
 }

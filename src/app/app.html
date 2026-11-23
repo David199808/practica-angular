@@ -36,9 +36,12 @@
   }
 </section>
 
-<app-marcador-agua></app-marcador-agua>
+<p>💧MARCADOR AGUA💧</p>
+<button (click)="mostrar.set(!mostrar())">Mostrar / Ocultar</button>
+@if (mostrar()) {
+  <app-marcador-agua> </app-marcador-agua>
+}
 
-<app-marcador-agua></app-marcador-agua>
 <app-boton-agua></app-boton-agua>
 
 <app-lista-mercado></app-lista-mercado>
@@ -60,3 +63,10 @@
 <p>Tareas</p>
 <app-lista-tarea></app-lista-tarea>
 <app-formulario-tarea></app-formulario-tarea>
+
+<p>CRONOMETRO</p>
+<button (click)="verCronometro.set(!verCronometro())">Mostrar / Ocultar cronómetro</button>
+
+@if (verCronometro()) {
+  <app-cronometro></app-cronometro>
+}
