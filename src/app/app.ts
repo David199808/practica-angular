@@ -20,6 +20,7 @@ import { ListaTarea } from './lista-tarea/lista-tarea';
 import { ListaPedidoHelados } from './lista-pedido-helados/lista-pedido-helados';
 import { Cronometro } from './cronometro/cronometro';
 import { Registro } from './registro/registro';
+import { Contacto } from './contacto/contacto';
 
 @Component({
   imports: [
@@ -43,6 +44,7 @@ import { Registro } from './registro/registro';
     ListaPedidoHelados,
     Cronometro,
     Registro,
+    Contacto,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
