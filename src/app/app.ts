@@ -19,6 +19,9 @@ import { FormularioTarea } from './formulario-tarea/formulario-tarea';
 import { ListaTarea } from './lista-tarea/lista-tarea';
 import { ListaPedidoHelados } from './lista-pedido-helados/lista-pedido-helados';
 import { Cronometro } from './cronometro/cronometro';
+import { Registro } from './registro/registro';
+import { Contacto } from './contacto/contacto';
+import { Reserva } from './reserva/reserva';
 
 @Component({
   imports: [
@@ -41,6 +44,9 @@ import { Cronometro } from './cronometro/cronometro';
     ListaTarea,
     ListaPedidoHelados,
     Cronometro,
+    Registro,
+    Contacto,
+    Reserva,
   ],
   selector: 'app-root',
   styleUrl: './app.css',

@@ -1,0 +1,31 @@
+<form [formGroup]="contacto" (ngSubmit)="enviar()">
+  <label>Nombre <input formControlName="nombre" /></label>
+  @if (contacto.controls.nombre.invalid && contacto.controls.nombre.touched) {
+    <small>Escribe tu nombre (Minímo 3 letras)</small>
+  }
+
+  <label>Celular <input formControlName="celular" /></label>
+  @if (contacto.controls.celular.invalid && contacto.controls.celular.touched) {
+    <small>Empieza por 3 y tiene 10 números</small>
+  }
+
+  <label
+    >Motivo
+    <select formControlName="motivo">
+      <option value="" disabled>Elige un motivo</option>
+      <option>Pedido</option>
+      <option>Reclamo</option>
+      <option>Otro</option>
+    </select>
+  </label>
+  @if (contacto.controls.motivo.invalid && contacto.controls.motivo.touched) {
+    <small>El motivo es necesario.</small>
+  }
+
+  <label>Mensaje <textarea formControlName="mensaje"></textarea></label>
+  @if (contacto.controls.mensaje.invalid && contacto.controls.mensaje.touched) {
+    <small>Mínimo 10 caracteres</small>
+  }
+
+  <button [disabled]="contacto.invalid">Enviar</button>
+</form>
