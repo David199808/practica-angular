@@ -1,0 +1,18 @@
+<form [formGroup]="registro" (ngSubmit)="enviar()">
+  <label>Nombre <input formControlName="nombre" /></label>
+  @if (registro.controls.nombre.invalid && registro.controls.nombre.touched) {
+    <small>Escribe tu nombre (mínimo 3 letras)</small>
+  }
+
+  <label>Correo <input formControlName="correo" /></label>
+  @if (registro.controls.correo.invalid && registro.controls.correo.touched) {
+    <small>Escribe un correo válido</small>
+  }
+
+  <label>Edad <input type="number" formControlName="edad" /></label>
+  @if (registro.controls.edad.invalid && registro.controls.edad.touched) {
+    <small>Edad minima 18 años</small>
+  }
+
+  <button [disabled]="registro.invalid">Registrarme</button>
+</form>
