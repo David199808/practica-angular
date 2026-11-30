@@ -21,6 +21,7 @@ import { ListaPedidoHelados } from './lista-pedido-helados/lista-pedido-helados'
 import { Cronometro } from './cronometro/cronometro';
 import { Registro } from './registro/registro';
 import { Contacto } from './contacto/contacto';
+import { Reserva } from './reserva/reserva';
 
 @Component({
   imports: [
@@ -45,6 +46,7 @@ import { Contacto } from './contacto/contacto';
     Cronometro,
     Registro,
     Contacto,
+    Reserva,
   ],
   selector: 'app-root',
   styleUrl: './app.css',

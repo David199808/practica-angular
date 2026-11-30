@@ -1,0 +1,33 @@
+<form [formGroup]="reserva" (ngSubmit)="enviar()">
+  <label>Nombre <input formControlName="nombre" /></label>
+  @if (reserva.controls.nombre.invalid && reserva.controls.nombre.touched) {
+    <small>Escribe tu nombre (Minímo 3 letras)</small>
+  }
+
+  <label>Fecha <input type="date" formControlName="fecha" /></label>
+  @if (reserva.controls.fecha.invalid && reserva.controls.fecha.touched) {
+    <small>Elige la fecha</small>
+  }
+
+  <label
+    >Hora
+    <select formControlName="hora">
+      <option value="" disabled>Elige la hora</option>
+      <option>12:00</option>
+      <option>13:00</option>
+      <option>19:00</option>
+      <option>20:00</option>
+    </select></label
+  >
+  @if (reserva.controls.hora.invalid && reserva.controls.hora.touched) {
+    <small>Elige una hora de reserva</small>
+  }
+
+  <label>Personas <input type="number" formControlName="personas" /></label>
+  @if (reserva.controls.personas.invalid && reserva.controls.personas.touched) {
+    <small>Mínimo (1) y Máximo (10)</small>
+  }
+
+  <label>Notas <textarea formControlName="notas"></textarea></label>
+  <button [disabled]="reserva.invalid">Reservar</button>
+</form>
