@@ -1,0 +1,10 @@
+@for (personaje of rickMorty.personajes(); track personaje.id) {
+  <article>
+    <img [src]="personaje.imagen" [alt]="personaje.nombre" />
+    <h2>{{ personaje.nombre }}</h2>
+    <p>{{ personaje.estado }} - {{ personaje.especie }}</p>
+    <p>{{ personaje.genero }}</p>
+  </article>
+} @empty {
+  Cargando personajes
+}

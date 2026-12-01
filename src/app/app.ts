@@ -22,6 +22,7 @@ import { Cronometro } from './cronometro/cronometro';
 import { Registro } from './registro/registro';
 import { Contacto } from './contacto/contacto';
 import { Reserva } from './reserva/reserva';
+import { Galeria } from './galeria/galeria';
 
 @Component({
   imports: [
@@ -47,6 +48,7 @@ import { Reserva } from './reserva/reserva';
     Registro,
     Contacto,
     Reserva,
+    Galeria,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
