@@ -1,0 +1,6 @@
+@for (personaje of personajes.value()?.results ?? []; track personaje.id) {
+  <article>
+    <img [src]="personaje.image" [alt]="personaje.name" />
+    <h2>{{ personaje.name }}</h2>
+  </article>
+}

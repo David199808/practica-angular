@@ -23,6 +23,7 @@ import { Registro } from './registro/registro';
 import { Contacto } from './contacto/contacto';
 import { Reserva } from './reserva/reserva';
 import { Galeria } from './galeria/galeria';
+import { PersonajesResource } from './personajes-resource/personajes-resource';
 
 @Component({
   imports: [
@@ -49,6 +50,7 @@ import { Galeria } from './galeria/galeria';
     Contacto,
     Reserva,
     Galeria,
+    PersonajesResource,
   ],
   selector: 'app-root',
   styleUrl: './app.css',
