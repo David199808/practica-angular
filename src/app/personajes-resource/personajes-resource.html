@@ -1,6 +1,15 @@
-@for (personaje of personajes.value()?.results ?? []; track personaje.id) {
-  <article>
-    <img [src]="personaje.image" [alt]="personaje.name" />
-    <h2>{{ personaje.name }}</h2>
-  </article>
+@if (personajes.isLoading()) {
+  <p>Cargando...</p>
+} @else if (personajes.error()) {
+  <p>No se pudo cargar</p>
+} @else {
+  @for (personaje of personajes.value()?.results ?? []; track personaje.id) {
+    <article>
+      <img [src]="personaje.image" [alt]="personaje.name" />
+      <h2>{{ personaje.name }}</h2>
+    </article>
+  }
 }
+<button [disabled]="pagina() === 1" (click)="anterior()">← Anterior</button>
+<p>Página {{ pagina() }}</p>
+<button (click)="siguiente()">Siguiente →</button>
